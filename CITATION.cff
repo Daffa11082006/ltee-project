@@ -5,6 +5,7 @@ abstract: "Variant calling on three E. coli clones from the Long-Term Evolution 
 type: software
 authors:
   - given-names: "Muhammad"
+    orcid: "https://orcid.org/0009-0005-6916-1376"
     family-names: "Daffa"
     email: "daffaindra88@gmail.com"
 repository-code: "https://github.com/ada-lovelace/ltee-project"

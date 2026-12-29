@@ -9,7 +9,7 @@ Built as the example project of the Reproducible and Open Science lessons.
 The analysis steps follow the Data Carpentry lesson *Wrangling
 Genomics* (CC BY 4.0).
 
-Author: Muhammad Daffa
+Author: Muhammad Daffa (ORCID [0009-0005-6916-1376](https://orcid.org/0009-0005-6916-1376))
 
 ## Publication
 
